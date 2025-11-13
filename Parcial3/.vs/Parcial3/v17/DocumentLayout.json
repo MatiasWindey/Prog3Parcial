@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D77C0750-BB10-4F3D-8D10-288BEA25B116}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\matt-\\desktop\\parcial3recu\\parcial3\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D77C0750-BB10-4F3D-8D10-288BEA25B116}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FA720E8-2747-4684-B06E-5F80572F50C7}|Parcial3\\Parcial3.csproj|c:\\users\\matt-\\desktop\\parcial3recu\\parcial3\\parcial3\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FA720E8-2747-4684-B06E-5F80572F50C7}|Parcial3\\Parcial3.csproj|solutionrelative:parcial3\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FA720E8-2747-4684-B06E-5F80572F50C7}|Parcial3\\Parcial3.csproj|c:\\users\\matt-\\desktop\\parcial3recu\\parcial3\\parcial3\\repos\\repolibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FA720E8-2747-4684-B06E-5F80572F50C7}|Parcial3\\Parcial3.csproj|solutionrelative:parcial3\\repos\\repolibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FA720E8-2747-4684-B06E-5F80572F50C7}|Parcial3\\Parcial3.csproj|c:\\users\\matt-\\desktop\\parcial3recu\\parcial3\\parcial3\\modelo\\prestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FA720E8-2747-4684-B06E-5F80572F50C7}|Parcial3\\Parcial3.csproj|solutionrelative:parcial3\\modelo\\prestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FA720E8-2747-4684-B06E-5F80572F50C7}|Parcial3\\Parcial3.csproj|c:\\users\\matt-\\desktop\\parcial3recu\\parcial3\\parcial3\\repos\\repoprestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FA720E8-2747-4684-B06E-5F80572F50C7}|Parcial3\\Parcial3.csproj|solutionrelative:parcial3\\repos\\repoprestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FA720E8-2747-4684-B06E-5F80572F50C7}|Parcial3\\Parcial3.csproj|c:\\users\\matt-\\desktop\\parcial3recu\\parcial3\\parcial3\\modelo\\socio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FA720E8-2747-4684-B06E-5F80572F50C7}|Parcial3\\Parcial3.csproj|solutionrelative:parcial3\\modelo\\socio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FA720E8-2747-4684-B06E-5F80572F50C7}|Parcial3\\Parcial3.csproj|c:\\users\\matt-\\desktop\\parcial3recu\\parcial3\\parcial3\\modelo\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FA720E8-2747-4684-B06E-5F80572F50C7}|Parcial3\\Parcial3.csproj|solutionrelative:parcial3\\modelo\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FA720E8-2747-4684-B06E-5F80572F50C7}|Parcial3\\Parcial3.csproj|c:\\users\\matt-\\desktop\\parcial3recu\\parcial3\\parcial3\\repos\\reposocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FA720E8-2747-4684-B06E-5F80572F50C7}|Parcial3\\Parcial3.csproj|solutionrelative:parcial3\\repos\\reposocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FA720E8-2747-4684-B06E-5F80572F50C7}|Parcial3\\Parcial3.csproj|c:\\users\\matt-\\desktop\\parcial3recu\\parcial3\\parcial3\\parcial3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5FA720E8-2747-4684-B06E-5F80572F50C7}|Parcial3\\Parcial3.csproj|solutionrelative:parcial3\\parcial3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D77C0750-BB10-4F3D-8D10-288BEA25B116}|ConsoleApp1\\ConsoleApp1.csproj|c:\\users\\matt-\\desktop\\parcial3recu\\parcial3\\consoleapp1\\consoleapp1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D77C0750-BB10-4F3D-8D10-288BEA25B116}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\consoleapp1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 391,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RepoPrestamo.cs",
+              "DocumentMoniker": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\Parcial3\\Repos\\RepoPrestamo.cs",
+              "RelativeDocumentMoniker": "Parcial3\\Repos\\RepoPrestamo.cs",
+              "ToolTip": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\Parcial3\\Repos\\RepoPrestamo.cs",
+              "RelativeToolTip": "Parcial3\\Repos\\RepoPrestamo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T22:29:13.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RepoLibro.cs",
+              "DocumentMoniker": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\Parcial3\\Repos\\RepoLibro.cs",
+              "RelativeDocumentMoniker": "Parcial3\\Repos\\RepoLibro.cs",
+              "ToolTip": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\Parcial3\\Repos\\RepoLibro.cs",
+              "RelativeToolTip": "Parcial3\\Repos\\RepoLibro.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAArwC0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T22:27:52.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\Parcial3\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Parcial3\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\Parcial3\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Parcial3\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T22:08:55.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Parcial3",
+              "DocumentMoniker": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\Parcial3\\Parcial3.csproj",
+              "RelativeDocumentMoniker": "Parcial3\\Parcial3.csproj",
+              "ToolTip": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\Parcial3\\Parcial3.csproj",
+              "RelativeToolTip": "Parcial3\\Parcial3.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-12T22:01:41.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ConsoleApp1",
+              "DocumentMoniker": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\ConsoleApp1\\ConsoleApp1.csproj",
+              "RelativeDocumentMoniker": "ConsoleApp1\\ConsoleApp1.csproj",
+              "ToolTip": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\ConsoleApp1\\ConsoleApp1.csproj",
+              "RelativeToolTip": "ConsoleApp1\\ConsoleApp1.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-12T21:55:44.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AQIAAK0AAAAAAAAAAAAnwMAAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T21:45:48.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RepoSocio.cs",
+              "DocumentMoniker": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\Parcial3\\Repos\\RepoSocio.cs",
+              "RelativeDocumentMoniker": "Parcial3\\Repos\\RepoSocio.cs",
+              "ToolTip": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\Parcial3\\Repos\\RepoSocio.cs",
+              "RelativeToolTip": "Parcial3\\Repos\\RepoSocio.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T22:29:27.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Prestamo.cs",
+              "DocumentMoniker": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\Parcial3\\Modelo\\Prestamo.cs",
+              "RelativeDocumentMoniker": "Parcial3\\Modelo\\Prestamo.cs",
+              "ToolTip": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\Parcial3\\Modelo\\Prestamo.cs",
+              "RelativeToolTip": "Parcial3\\Modelo\\Prestamo.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAwwBAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T21:47:39.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Socio.cs",
+              "DocumentMoniker": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\Parcial3\\Modelo\\Socio.cs",
+              "RelativeDocumentMoniker": "Parcial3\\Modelo\\Socio.cs",
+              "ToolTip": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\Parcial3\\Modelo\\Socio.cs",
+              "RelativeToolTip": "Parcial3\\Modelo\\Socio.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAxwBIAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T21:47:10.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Libro.cs",
+              "DocumentMoniker": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\Parcial3\\Modelo\\Libro.cs",
+              "RelativeDocumentMoniker": "Parcial3\\Modelo\\Libro.cs",
+              "ToolTip": "C:\\Users\\Matt-\\Desktop\\Parcial3recu\\Parcial3\\Parcial3\\Modelo\\Libro.cs",
+              "RelativeToolTip": "Parcial3\\Modelo\\Libro.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAzwBcAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T21:45:20.85Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
